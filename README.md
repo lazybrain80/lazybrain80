@@ -15,6 +15,15 @@
 
 ---
 
+### ✍️ Blog
+
+Career, projects and dev notes (in Korean) → **[lazybrain80.github.io](https://lazybrain80.github.io)**
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+---
+
 ### 🧰 Tech Stack
 
 - **Languages**
@@ -41,6 +50,7 @@
 
 ### 📫 Get in Touch
 
+- Blog: [lazybrain80.github.io](https://lazybrain80.github.io)  
 - Instagram: [@lazybrain404](https://www.instagram.com/lazybrain404)  
 - Email: `lazybrain80@gmail.com`  
 - GitHub: [@lazybrain80](https://github.com/lazybrain80)
