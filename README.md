@@ -20,6 +20,11 @@
 Career, projects and dev notes (in Korean) → **[lazybrain80.github.io](https://lazybrain80.github.io)**
 
 <!-- BLOG-POST-LIST:START -->
+- [The Traveling Soul 5편: Claude Code에게 부탁할 것과 강제할 것](https://lazybrain80.github.io/blog/building-with-claude-code/)
+- [The Traveling Soul 4편: 피지컬 AI의 주인공은 몸이었다](https://lazybrain80.github.io/blog/traveling-soul-retrospective/)
+- [The Traveling Soul 3편: 전시장에서 화면이 멈추지 않게](https://lazybrain80.github.io/blog/keeping-exhibition-screens-alive/)
+- [The Traveling Soul 2편: 웹앱 하나, 서버 하나로 띄운 전시 화면 세 가지](https://lazybrain80.github.io/blog/one-app-one-server/)
+- [The Traveling Soul 1편: AI가 &#39;알아챘다&#39;는 걸 말없이 보여 주기](https://lazybrain80.github.io/blog/noticed-without-words/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
