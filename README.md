@@ -56,6 +56,7 @@ Career, projects and dev notes (in Korean) → **[lazybrain80.github.io](https:/
 ### 📫 Get in Touch
 
 - Blog: [lazybrain80.github.io](https://lazybrain80.github.io)  
+- X: [@lazybrain8002](https://x.com/lazybrain8002) (dev notes in Korean, automated)  
 - Instagram: [@lazybrain404](https://www.instagram.com/lazybrain404)  
 - Email: `lazybrain80@gmail.com`  
 - GitHub: [@lazybrain80](https://github.com/lazybrain80)
